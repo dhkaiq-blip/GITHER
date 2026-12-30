@@ -1,0 +1,14 @@
+*.p12
+*.jks
+*.pass
+*.keystore
+*.pem
+*.apk
+*.zip
+*.exe
+*.dll
+*.idsig
+*.env*
+temp-*/
+DODE-Windows/
+node_modules/

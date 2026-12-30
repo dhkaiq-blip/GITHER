@@ -1,0 +1,2 @@
+e0e647e792075ddbe6698f8cf49cead59dce9a15aa980fd2d35fb45dd406729f  DODE-Android.apk
+e7220077da279ebea14918d242c04934cfb59352c9fa4b0b9b7c41cdd639ff2c  DODE-Windows.zip
